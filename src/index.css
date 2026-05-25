@@ -21,3 +21,123 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
 }
+
+/* ==========================================================
+   CAMEL & CREAM PREMIUM PALETTE THEME EXECUTED DIRECTLY
+   Swaps all generic workspace blues/oranges with luxury warm colors
+   ========================================================== */
+
+/* Background Cream Adjustments */
+body, html, [class*="bg-[#F9F9F9]"] {
+  background-color: #FAF5EB !important; /* Soft Premium Cream */
+  color: #43392F !important; /* Natural Charcoal Espresso blend */
+}
+
+/* Secondary background elements like light cards, tables, panels */
+[class*="bg-slate-100"], 
+[class*="bg-slate-50"], 
+[class*="bg-slate-100/80"], 
+[class*="bg-amber-50"] {
+  background-color: #F4ECE1 !important; /* Velvet Rich Cream */
+}
+
+/* Floating widgets, cards, structures */
+[class*="bg-white"], 
+[class*="bg-white/95"] {
+  background-color: #FFFDF9 !important; /* Silk Alabaster Cream */
+}
+
+/* Primary Camel Colors (Replaces default deep navy/blue [#2C5F8D]) */
+[class*="bg-[#2C5F8D]"] {
+  background-color: #8C6239 !important; /* Rich Luxury Camel */
+}
+[class*="text-[#2C5F8D]"] {
+  color: #8C6239 !important;
+}
+[class*="border-[#2C5F8D]"] {
+  border-color: #8C6239 !important;
+}
+[class*="focus:border-[#2C5F8D]"]:focus {
+  border-color: #8C6239 !important;
+}
+[class*="focus:ring-[#2C5F8D]"]:focus {
+  --tw-ring-color: #8C6239 !important;
+  border-color: #8C6239 !important;
+}
+
+/* Opacity variants of primary styled components */
+[class*="bg-[#2C5F8D]/10"] {
+  background-color: rgba(140, 98, 57, 0.12) !important;
+}
+[class*="bg-[#2C5F8D]/5"] {
+  background-color: rgba(140, 98, 57, 0.05) !important;
+}
+
+/* Selection properties & hover rules */
+[class*="selection:bg-[#2C5F8D]"]::selection {
+  background-color: #8C6239 !important;
+  color: #FFFDF9 !important;
+}
+
+/* Hover adjustments & nested triggers (Replacing [#1E4264] hover navy with Espresso Deep Camel) */
+[class*="hover:bg-[#1E4264]"]:hover, 
+[class*="bg-[#1E4264]"] {
+  background-color: #5D3F22 !important; /* Deeper Espresso roast */
+}
+
+/* Ambient Highlight Accent Camel/Honey (Replaces vibrant active orange-[#FF6B35]) */
+[class*="bg-[#FF6B35]"] {
+  background-color: #C19A6B !important; /* Antique Gold Camel Accent */
+}
+[class*="text-[#FF6B35]"] {
+  color: #C19A6B !important;
+}
+[class*="hover:bg-orange-600"]:hover, 
+[class*="bg-orange-500"],
+[class*="bg-orange-500/90"] {
+  background-color: #A37F55 !important; /* Golden Honey roast */
+}
+[class*="text-orange-400"] {
+  color: #EADBC8 !important; /* Pale Ivory Camel accent text */
+}
+[class*="text-orange-500"] {
+  color: #C19A6B !important;
+}
+[class*="bg-orange-400"] {
+  background-color: #E3CAA5 !important; /* Soft sand gold */
+}
+[class*="border-orange-500"] {
+  border-color: #C19A6B !important;
+}
+
+/* Refined Natural Text Contrast (Substituting cold blued grays with warm cocoa-slate) */
+[class*="text-slate-800"], 
+[class*="text-gray-800"], 
+[class*="text-slate-900"], 
+[class*="text-gray-900"], 
+[class*="text-slate-700"] {
+  color: #2F241A !important; /* Rich Charcoal-Brown for reading logic */
+}
+[class*="text-slate-600"], 
+[class*="text-slate-500"], 
+[class*="text-gray-500"] {
+  color: #5E5042 !important; /* Delicate Soft Cocoa */
+}
+[class*="text-blue-100"] {
+  color: #FBF8F3 !important; /* Silk Cream light notes */
+}
+
+/* Dynamic Hero Gradients (Replacing dark space blues with sophisticated Camel dusk gradient) */
+section.bg-gradient-to-br, 
+[class*="from-slate-900"] {
+  background-image: linear-gradient(to bottom right, #3C2A1C, #61432C, #8C6239) !important;
+}
+
+/* Sophisticated Borders (Replacing cold gray borders with vintage warm beige borders) */
+[class*="border-slate-100"], 
+[class*="border-slate-200"], 
+[class*="border-slate-200/50"], 
+[class*="border-slate-200/60"] {
+  border-color: #EAE3D2 !important; /* Warm Linen Borders */
+}
+
