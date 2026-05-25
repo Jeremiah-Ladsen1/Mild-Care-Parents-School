@@ -1,0 +1,6 @@
+{
+  "name": "Mild Care Parents School Munyonyo",
+  "description": "Premium school website for Mild Care Parents School Munyonyo in Kampala, Uganda, featuring our curriculum details, fee structure, parent portal system, campus tours, interactive admissions forms, and a server-side Gemini AI Admissions Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
